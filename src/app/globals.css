@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Bite Rushh Cafe — Tailwind v4 Design Tokens */
+@theme {
+  /* Core Brand Palette */
+  --color-espresso: #331207;
+  --color-espresso-deep: #220C05;
+  --color-rush: #E84A0C;
+  --color-rush-hover: #CC3D06;
+  --color-citrus: #F57C1F;
+  --color-canvas: #FFFDF9;
+  --color-cream: #FAF4EC;
+  --color-surface: #FFFFFF;
+  --color-sand: #EADFD2;
+  --color-mocha: #6E4F40;
+
+  /* Semantic Status Tokens */
+  --color-status-success: #16A34A;
+  --color-status-success-bg: #DCFCE7;
+  --color-status-warn: #D97706;
+  --color-status-warn-bg: #FEF3C7;
+  --color-status-alert: #DC2626;
+  --color-status-alert-bg: #FEE2E2;
+
+  /* Compatibility Aliases for existing utility classes */
+  --color-brand-50: #FAF4EC;
+  --color-brand-100: #EADFD2;
+  --color-brand-500: #F57C1F;
+  --color-brand-600: #E84A0C;
+  --color-brand-700: #CC3D06;
+  --color-express: #F57C1F;
+  --color-live: #E84A0C;
+
+  /* Typography */
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html,
+body {
+  background-color: #FFFDF9;
+  color: #331207;
+  @apply antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
